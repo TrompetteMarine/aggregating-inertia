@@ -19,6 +19,10 @@ anchor and absorb what others think. The paper shows how this inertia aggregates
 behaviour moves near the tipping point, whether the shift is gradual or abrupt — and what records of when and how much
 people revise can and cannot reveal. This repository computes all of it.
 
+The [Online Supplement](supplement/README.md) to the statistical-physics version of the paper is in `supplement/`:
+the proofs that version omits, partial resets, the numerical methods, their validation and the robustness checks, with a
+table that translates between its vocabulary and the one used here.
+
 ## Run it
 
 With Docker (nothing else needed):
@@ -163,6 +167,7 @@ figures/     the figures, light and dark, PDF and PNG; figures/paper: the paper'
 paper/       the TikZ and PGFPlots sources of the paper's figures
 reference/   the paper's Python and C pipeline and its results
 tests_ref/   comparisons between the engine and the reference
+supplement/  Online Supplement to the statistical-physics version: proofs, methods, robustness (Markdown and PDF)
 lean/        Lean 4 proofs of the analytic results of Section 3 (Mathlib)
 ```
 
